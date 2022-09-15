@@ -2,7 +2,6 @@ This repository has stricter requirements for code styles, but they are not enti
 ## Requirements
 The snake case is recommended for the naming of variables and constants.
 
-`int       an_integer;`
-
-`const int const_val;`
+    int       an_integer;
+    const int const_val;`
 
