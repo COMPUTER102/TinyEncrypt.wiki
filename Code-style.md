@@ -6,7 +6,7 @@ The snake case is recommended for the naming of variables and constants.
     const int const_val;`
 Also, function names are recommended to be named with snake cases.
 
-    void func()
+    void some_func()
     {
         ;
     }
